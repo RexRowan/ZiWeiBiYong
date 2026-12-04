@@ -79,7 +79,6 @@ for title, id_ in leaves:
             '<meta name="viewport" content="width=device-width,initial-scale=1">\n'
             f'<title>{html.escape(full_title)}</title>\n'
             + meta(full_title, desc, f'{BASE}/share/{id_}.html') +
-            f'<meta http-equiv="refresh" content="0;url={html.escape(target, quote=True)}">\n'
             f'<script>location.replace({json.dumps(target)});</script>\n'
             '</head><body style="background:#111;color:#E5D3B3;font-family:serif;text-align:center;padding:3rem 1rem">\n'
             f'<p><a style="color:#E5D3B3" href="{html.escape(target, quote=True)}">{html.escape(title)}</a></p>\n'
