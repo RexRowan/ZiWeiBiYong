@@ -9,7 +9,9 @@
 
 產出：
     share/<題目id>.html   每篇一個小頁面，帶標題與簡介，打開後自動跳到 index.html#<id>
-    index.html            <head> 裡加入（或更新）預設的 og:title / og:description
+    index.html            <head> 裡加入（或更新）預設的 og:title / og:description / og:image
+
+預覽圖：同資料夾的 og.png（玄鳥，1200×630），請和 index.html 放在同一層一起提交。
 
 分享時請貼：<網址>/share/<題目id>.html
 標題取目錄裡的題名；簡介取該題的釋名，沒有釋名就取正文開頭。
@@ -58,7 +60,11 @@ def meta(title, desc, url):
             f'<meta property="og:description" content="{d}">\n'
             f'<meta property="og:url" content="{u}">\n'
             f'<meta name="description" content="{d}">\n'
-            f'<meta name="twitter:card" content="summary">\n'
+            f'<meta property="og:image" content="{html.escape(BASE)}/og.png">\n'
+            f'<meta property="og:image:width" content="1200">\n'
+            f'<meta property="og:image:height" content="630">\n'
+            f'<meta name="twitter:card" content="summary_large_image">\n'
+            f'<meta name="twitter:image" content="{html.escape(BASE)}/og.png">\n'
             f'<meta name="twitter:title" content="{t}">\n'
             f'<meta name="twitter:description" content="{d}">\n')
 
